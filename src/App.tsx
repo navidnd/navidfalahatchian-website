@@ -170,11 +170,21 @@ function App() {
   const closeMenu = () => setMenuOpen(false)
 
   return (
-    <div className="site-shell" dir="rtl">
+    <div
+      className="site-shell"
+      dir="rtl"
+      itemScope
+      itemType="https://schema.org/Person"
+    >
       <header className={`header ${scrolled ? "header--scrolled" : ""}`}>
-        <a className="brand" href="#top" aria-label="صفحه اصلی نوید">
+        <a
+          className="brand"
+          href="#top"
+          aria-label="صفحه اصلی نوید"
+          itemProp="url"
+        >
           <span className="brand-mark">ن</span>
-          <span>نوید فلاحت‌چیان</span>
+          <span itemProp="name">نوید فلاحت‌چیان</span>
         </a>
 
         <nav
@@ -242,6 +252,7 @@ function App() {
               <img
                 src="/assets/navid-falahatchian-formal.jpg"
                 alt="نوید فلاحت‌چیان، متخصص بازاریابی دیجیتال"
+                itemProp="image"
               />
               <div className="image-caption">
                 <span>تهران، ایران</span>
@@ -438,7 +449,7 @@ function App() {
               تصمیم درست منتهی شود.
             </blockquote>
             <div>
-              <strong>نوید فلاحت‌چیان</strong>
+              <strong itemProp="name">نوید فلاحت‌چیان</strong>
               <span>Performance Marketing & Analytics Specialist</span>
             </div>
           </div>
@@ -461,6 +472,7 @@ function App() {
             <a
               className="contact-email"
               href="mailto:Navid.falahatchian@gmail.com"
+              itemProp="email"
             >
               <span>
                 <Icon name="mail" size={22} /> Navid.falahatchian@gmail.com
@@ -475,6 +487,7 @@ function App() {
                 href="https://linkedin.com/in/Navid-falahatchian"
                 target="_blank"
                 rel="noreferrer"
+                itemProp="sameAs"
               >
                 <Icon name="linkedin" size={18} /> LinkedIn
               </a>
@@ -482,6 +495,7 @@ function App() {
                 href="https://behance.net/Navidfalahatchian"
                 target="_blank"
                 rel="noreferrer"
+                itemProp="sameAs"
               >
                 Behance
               </a>

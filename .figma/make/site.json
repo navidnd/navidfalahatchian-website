@@ -1,10 +1,17 @@
 {
-  "description": "A modern, minimalist personal portfolio showcasing professional experience, selected projects, and skills in an interactive, polished single-page profile.",
+  "title": "نوید فلاحت‌چیان | پرفورمنس مارکتینگ، تحلیل داده و استراتژی دیجیتال",
+  "description": "پورتفولیوی رسمی نوید فلاحت‌چیان؛ متخصص پرفورمنس مارکتینگ، تحلیل داده، SEO و استراتژی دیجیتال. سوابق، پروژه‌های منتخب و مهارت‌ها.",
+  "language": "fa",
   "robots": {
-    "index": false
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.svg"
+  },
+  "openGraph": {
+    "image": "/assets/navid-falahatchian-portrait.png"
   },
   "accessibility": {
-    "addBypassLinks": false,
-    "ignoreReducedMotion": false
+    "addBypassLinks": true
   }
 }
