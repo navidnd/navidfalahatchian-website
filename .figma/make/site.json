@@ -1,0 +1,10 @@
+{
+  "description": "A modern, minimalist personal portfolio showcasing professional experience, selected projects, and skills in an interactive, polished single-page profile.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
