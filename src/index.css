@@ -118,11 +118,10 @@ html {
 .hero-stats strong { font-size: 31px; letter-spacing: -1px; }
 .hero-stats span { color: var(--muted); font-size: 12px; }
 
-.ticker { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--cream); padding: 15px 0; direction: ltr; display: flex; justify-content: center; }
-.ticker-orbit { position: relative; width: 130px; height: 130px; }
-.ticker-orbit-svg { position: absolute; inset: 0; width: 130px; height: 130px; animation: tickerSpin 14s linear infinite; }
-.ticker-orbit-svg text { font: 9px Arial, sans-serif; letter-spacing: 2px; fill: var(--ink); text-transform: uppercase; }
-.ticker-center { position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--ink); }
+.ticker { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--cream); padding: 15px 0; direction: ltr; }
+.ticker-track { display: flex; flex-wrap: nowrap; width: max-content; animation: tickerScroll 30s linear infinite; will-change: transform; }
+.ticker-track span { display: inline-flex; flex-shrink: 0; align-items: center; gap: 28px; margin-right: 28px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; white-space: nowrap; }
+.ticker-track i { width: 5px; height: 5px; background: var(--ink); transform: rotate(45deg); }
 
 .section { padding: 125px 7vw; scroll-margin-top: 65px; }
 .section-intro { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
@@ -211,7 +210,7 @@ html {
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
 .reveal.is-visible { opacity: 1; transform: none; }
 
-@keyframes tickerSpin { to { transform: rotate(360deg); } }
+@keyframes tickerScroll { to { transform: translateX(-25%); } }
 @keyframes float { 50% { transform: translateY(10px) rotate(3deg); } }
 @keyframes pulse { 50% { box-shadow: 0 0 0 7px rgba(169,217,150,0); } }
 @keyframes panelIn { from { opacity: 0; transform: translateY(12px); } }
@@ -288,6 +287,6 @@ html {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-  .ticker-orbit-svg { animation: tickerSpin 14s linear infinite !important; animation-iteration-count: infinite !important; }
+  .ticker-track { animation: tickerScroll 30s linear infinite !important; animation-iteration-count: infinite !important; }
   .reveal { opacity: 1; transform: none; }
 }
