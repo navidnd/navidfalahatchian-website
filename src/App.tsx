@@ -274,22 +274,27 @@ function App() {
         </section>
 
         <div className="ticker" aria-hidden="true">
-          <div className="ticker-track">
-            {[...Array(2)].flatMap((_, group) =>
-              [
-                "Performance Marketing",
-                "Google Ads",
-                "Marketing Analytics",
-                "CRO",
-                "Technical SEO",
-                "UI / UX",
-              ].map((item, index) => (
-                <span key={`${group}-${index}`}>
-                  {item}
-                  <i />
-                </span>
-              )),
-            )}
+          <div className="ticker-orbit">
+            <svg
+              className="ticker-orbit-svg"
+              viewBox="0 0 200 200"
+              width="200"
+              height="200"
+            >
+              <defs>
+                <path
+                  id="ticker-circle"
+                  d="M 100,100 m -74,0 a 74,74 0 1,1 148,0 a 74,74 0 1,1 -148,0"
+                />
+              </defs>
+              <text>
+                <textPath href="#ticker-circle" startOffset="0%">
+                  PERFORMANCE MARKETING · GOOGLE ADS · MARKETING ANALYTICS · CRO
+                  · TECHNICAL SEO · UI / UX ·{" "}
+                </textPath>
+              </text>
+            </svg>
+            <span className="ticker-center">✦</span>
           </div>
         </div>
 
